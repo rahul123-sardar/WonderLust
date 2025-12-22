@@ -1,5 +1,5 @@
 {
-  "engines":{
+  "engine":{
     "node":"24.11.1"
   },
   "name": "project---phase-1-(part-a)",
